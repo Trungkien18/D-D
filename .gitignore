@@ -1,0 +1,15 @@
+# Godot 4
+.godot/
+
+# Imported assets
+.import/
+*.import
+
+# Exported builds
+export/
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db

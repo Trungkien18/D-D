@@ -1,0 +1,54 @@
+{
+	"scandal_bribes": {
+		"title": "Bê Bối Tham Nhũng!",
+		"desc": "Báo chí phanh phui tài sản bất minh của bạn. Kẻ thù chính trị đang lợi dụng cơ hội này. Bạn xử lý sao?",
+		"min_job_level": 4,
+		"max_job_level": 14,
+		"options": [
+			{"text": "Bịt miệng nhà báo (-$1000)", "effect": "scandal_bribe"},
+			{"text": "Dùng quyền lực dập tắt (-20 Quyền lực)", "effect": "scandal_power"},
+			{"text": "Im lặng chờ qua chuyện (-50 Uy tín)", "effect": "scandal_ignore"}
+		]
+	},
+	"coup_detat": {
+		"title": "ĐẢO CHÍNH TỘT ĐỘNG!",
+		"desc": "Sự yếu kém của bạn đã làm phật lòng quân đội. Lính vũ trang đang bao vây dinh thự!",
+		"min_job_level": 10,
+		"max_job_level": 21,
+		"options": [
+			{"text": "Tử thủ! (Cần Quân sự > 60)", "effect": "coup_fight"},
+			{"text": "Đầu hàng, bỏ trốn ra nước ngoài", "effect": "coup_surrender"}
+		]
+	},
+	"party_congress": {
+		"title": "Kỳ Đại Hội Trọng Đại",
+		"desc": "Đại hội chia lại quyền lực tối cao đang diễn ra. Đây là cơ hội để bạn củng cố phe cánh.",
+		"min_job_level": 3,
+		"max_job_level": 21,
+		"options": [
+			{"text": "Chi tiền mua chuộc đại biểu (-$2000, +50 Uy tín)", "effect": "congress_lobby"},
+			{"text": "Đọc diễn văn hùng hồn (Cần Ngoại giao > 50, +30 Quyền lực)", "effect": "congress_speech"},
+			{"text": "Ngồi im quan sát an toàn", "effect": "congress_sit"}
+		]
+	},
+	"secret_mine_1": {
+		"title": "Kho báu biên giới",
+		"desc": "Tay sai báo cáo phát hiện một mỏ quặng hiếm ở vùng biên. Dù chưa được cấp phép, lợi nhuận là khổng lồ.",
+		"min_job_level": 1,
+		"max_job_level": 6,
+		"options": [
+			{"text": "Khai thác lậu! (+$3000, Rủi ro sau này)", "effect": "mine_illegal"},
+			{"text": "Báo cáo chính phủ (+20 Uy tín)", "effect": "mine_legal"}
+		]
+	},
+	"secret_mine_2": {
+		"title": "Thanh Tra Đột Xuất",
+		"desc": "Chính phủ bất ngờ phái đoàn thanh tra xuống khu mỏ lậu của bạn. Nguy cơ tù tội rất cao!",
+		"min_job_level": 1,
+		"max_job_level": 7,
+		"options": [
+			{"text": "Hối lộ đoàn thanh tra (-$2000)", "effect": "mine_bribe"},
+			{"text": "Bắt đàn em nhận tội thay (-10 Lãnh đạo, -30 Uy tín)", "effect": "mine_scapegoat"}
+		]
+	}
+}

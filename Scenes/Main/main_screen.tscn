@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://mxl5hl4453nr"]
+
+[ext_resource type="Script" uid="uid://c1g2q8opoy3v4" path="res://Scripts/Controllers/main_screen.gd" id="1_els61"]
+
+[node name="MainScreen" type="Control" unique_id=35690427]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_els61")
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=586172488]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=285914091]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=54771502]
+layout_mode = 2
+
+[node name="JobLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1600487652]
+layout_mode = 2
+
+[node name="TimeLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=295638260]
+layout_mode = 2
+
+[node name="APLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=252571587]
+layout_mode = 2
+
+[node name="HealthLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1137910615]
+layout_mode = 2
+
+[node name="MoneyLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1370414759]
+layout_mode = 2
+
+[node name="StatsGrid" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=993853803]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="PowerLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=868337910]
+layout_mode = 2
+
+[node name="IQLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=1913391847]
+layout_mode = 2
+
+[node name="LeadershipLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=961807066]
+layout_mode = 2
+
+[node name="TacticsLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=297511990]
+layout_mode = 2
+
+[node name="DiplomacyLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=1071344616]
+layout_mode = 2
+
+[node name="TraitsLabel" type="Label" parent="MarginContainer/VBoxContainer/StatsGrid" unique_id=1892956489]
+layout_mode = 2
+
+[node name="NextMonthButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=53508395]
+layout_mode = 2
+text = "Qua Tháng Mới"
+
+[node name="ActionPanel" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=446047663]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="WorkButton" type="Button" parent="MarginContainer/VBoxContainer/ActionPanel" unique_id=674330202]
+layout_mode = 2
+text = "Làm việc (-1 AP)"
+
+[node name="StudyButton" type="Button" parent="MarginContainer/VBoxContainer/ActionPanel" unique_id=1319247713]
+layout_mode = 2
+text = "Học tập (-1 AP)"
+
+[node name="RestButton" type="Button" parent="MarginContainer/VBoxContainer/ActionPanel" unique_id=2084910454]
+layout_mode = 2
+text = "Nghỉ ngơi (-1 AP)"
+
+[node name="PromoteButton" type="Button" parent="MarginContainer/VBoxContainer/ActionPanel" unique_id=569738015]
+layout_mode = 2
+text = "Thăng tiến (-2 AP)"
+
+[node name="NamingPopup" type="ColorRect" parent="." unique_id=1864704387]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.43137255)
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="NamingPopup" unique_id=721616963]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="NamingPopup/PanelContainer" unique_id=334474347]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NamingPopup/PanelContainer/MarginContainer" unique_id=407180047]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=1660288139]
+layout_mode = 2
+text = "Gia tộc của bạn tên gì?"
+
+[node name="FamilyNameInput" type="LineEdit" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=1582629276]
+layout_mode = 2
+placeholder_text = "Nhập Họ"
+
+[node name="FirstNameInput" type="LineEdit" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=686131708]
+layout_mode = 2
+placeholder_text = "Nhập Tên"
+
+[node name="FactionButtons" type="HBoxContainer" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=2061622120]
+layout_mode = 2
+
+[node name="CapitalistButton" type="Button" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer/FactionButtons" unique_id=775631309]
+layout_mode = 2
+text = "Chọn Tư Bản"
+
+[node name="CommunistButton" type="Button" parent="NamingPopup/PanelContainer/MarginContainer/VBoxContainer/FactionButtons" unique_id=1217360558]
+layout_mode = 2
+text = "Chọn Cộng Sản"
+
+[node name="EventPopup" type="ColorRect" parent="." unique_id=212894244]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.20784314)
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="EventPopup" unique_id=999611750]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.5
+offset_top = -33.0
+offset_right = 76.5
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="EventPopup/PanelContainer" unique_id=1862747675]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EventPopup/PanelContainer/MarginContainer" unique_id=1951043171]
+layout_mode = 2
+
+[node name="EventTitle" type="Label" parent="EventPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=1489352058]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "TÊN SỰ KIỆN"
+
+[node name="EventDesc" type="Label" parent="EventPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=796952843]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="OptionsContainer" type="VBoxContainer" parent="EventPopup/PanelContainer/MarginContainer/VBoxContainer" unique_id=718732693]
+layout_mode = 2

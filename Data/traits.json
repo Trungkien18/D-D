@@ -1,0 +1,27 @@
+{
+	"genius": {
+		"name": "Thiên Tài",
+		"desc": "Trí tuệ vượt trội bẩm sinh (+20 IQ).",
+		"effects": {"iq": 20}
+	},
+	"sickly": {
+		"name": "Ốm Yếu",
+		"desc": "Thể trạng kém từ nhỏ (-20 Máu tối đa).",
+		"effects": {"max_health": -20}
+	},
+	"charismatic": {
+		"name": "Hào Hoa",
+		"desc": "Lời nói có trọng lượng, thu hút đám đông (+10 Ngoại giao, +10 Lãnh đạo).",
+		"effects": {"diplomacy": 10, "leadership": 10}
+	},
+	"ambitious": {
+		"name": "Tham Vọng",
+		"desc": "Khao khát quyền lực tột độ (+20 Tham vọng).",
+		"effects": {"ambition": 20}
+	},
+	"greedy": {
+		"name": "Tham Lam",
+		"desc": "Yêu tiền hơn sinh mệnh (+10 Kinh tế, nhưng dễ bị mua chuộc).",
+		"effects": {"economics": 10}
+	}
+}
